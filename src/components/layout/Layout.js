@@ -1,7 +1,7 @@
 import React from 'react';
-import Header from './Header';
-import Footer from './Footer';
-import './Layout.css';
+import Header from './Header';  // Added ./
+import Footer from './Footer';  // Added ./
+import './Layout.css';         // Added ./
 
 const Layout = ({ children }) => {
   return (

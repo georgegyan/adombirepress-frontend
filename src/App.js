@@ -1,12 +1,19 @@
 import React from 'react';
+import Layout from './components/layout/Layout';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <h1>Adombire Press - Coming Soon</h1>
-      <p>React frontend under construction...</p>
-    </div>
+    <Layout>
+      <div className="home-hero">
+        <h1>Welcome to Adombire Press</h1>
+        <p>Discover amazing stories, insights, and news from around the world.</p>
+        <div className="hero-actions">
+          <button className="btn-primary">Explore Posts</button>
+          <button className="btn-secondary">Learn More</button>
+        </div>
+      </div>
+    </Layout>
   );
 }
 
